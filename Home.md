@@ -1,5 +1,3 @@
-Welcome to the laptop-mode-tools wiki!
-
 
 # Some common problems and fixing them
 
