@@ -4,8 +4,7 @@ Welcome to the laptop-mode-tools wiki!
 # Some common problems and fixing them
 
 
-My USB Mouse / Keyboard stops working after seconds of inactivity
------------------------------------------------------------------
+## My USB Mouse / Keyboard stops working after seconds of inactivity
 
 Many devices advertise power savings but misbehave when power savings
 is triggered. Laptop Mode Tools, by default, enabled power savings
