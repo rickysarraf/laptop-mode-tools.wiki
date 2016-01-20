@@ -1,3 +1,5 @@
+https://groups.google.com/d/forum/laptop-mode-tools
+
 <iframe id="forum_embed"
   src="javascript:void(0)"
   scrolling="no"
