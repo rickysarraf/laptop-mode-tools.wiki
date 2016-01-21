@@ -19,5 +19,5 @@ cd laptop-mode-tools_x.y
 <li>If you are running Slackware, add this line: <pre style="margin-left: 80px;">/etc/rc.d/init.d/laptop-mode restart</pre> to your rc.local.
 </li></ol>
 
-<h3>Downloads</h3>
-<a href="internal:tools/downloads/laptop-mode-tools_1.68.1.tar.gz">laptop-mode-tools_1.68.1.tar.gz</a>
+<h3>[Downloads](https://github.com/rickysarraf/laptop-mode-tools/releases)</h3>
+
