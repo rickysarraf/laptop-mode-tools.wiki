@@ -2,7 +2,7 @@ https://groups.google.com/d/forum/laptop-mode-tools
 
 For registrations, you can definitely get registered with just the email interface:
 
-Procedure to join Laptop Mode Tools Group without creating a Google account:
+Procedure to join **Laptop Mode Tools Group** without creating a Google account:
 
 Look for group email address in the heading of “Group email”, it will look like: Laptop-Mode-Tools@googlegroups.com or visit the group web page on Google Groups, and click on “About this group”.
 
