@@ -8,17 +8,3 @@ Install a package from the [packages page](http://samwel.tk/laptop_mode/packages
 
 Support
 If you experience any problems, be sure to check the FAQ first. Otherwise, Open a [ticket](https://github.com/rickysarraf/laptop-mode-tools/issues), or ask a question on the [mailing list](https://groups.google.com/d/forum/laptop-mode-tools). If neither work, you can send an e-mail to Ritesh Raj Sarraf
-# Some common problems and fixing them
-
-
-## My USB Mouse / Keyboard stops working after seconds of inactivity
-
-Many devices advertise power savings but misbehave when power savings
-is triggered. Laptop Mode Tools, by default, enabled power savings
-for all devices.
-
-If you have devices, that mis-behave when running on battery, you
-can blacklist them.
-
-For details on blacklisting the device, please refer to the configuration
-details in **_/etc/laptop-mode/conf.d/runtime-pm.conf_**
