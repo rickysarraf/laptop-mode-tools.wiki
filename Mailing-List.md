@@ -4,9 +4,9 @@ For registrations, you can definitely get registered with just the email interfa
 
 Procedure to join Laptop Mode Tools Group without creating a Google account:
 
-Look for group email address in the heading of “Group email”, it will look like: laptop-mode-tools@googlegroups.com or visit the group web page on Google Groups, and click on “About this group”.
+Look for group email address in the heading of “Group email”, it will look like: Laptop-Mode-Tools@googlegroups.com or visit the group web page on Google Groups, and click on “About this group”.
 
-Send an email to (Group Name)+subscribe@googlegroups.com. +subscribe is the key, which is appended to the end of group’s email address. (Group Name) is the name of the group. Space is substituted by “-” (hyphen).
+Send an email to Laptop-Mode-Tools+subscribe@googlegroups.com. +subscribe is the key, which is appended to the end of group’s email address. (Group Name) is the name of the group. Space is substituted by “-” (hyphen).
 
 Example:
 To subscribe: **laptop-mode-tools+subscribe@googlegroups.com**
