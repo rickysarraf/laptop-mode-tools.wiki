@@ -10,7 +10,7 @@ Install the <a href="internal:<front>">laptop mode tools</a>, they contain all y
 
 <h3>Bug reports</h3>
 
-Please mail/CC bug reports and feature requests to <a href="mailto:rrs@researchut.com ">Ritesh Raj Sarraf</a> or send them to the [Laptop Mode Tools Mailing List](https://groups.google.com/d/forum/laptop-mode-tools). If you post them on the linux kernel mailing list I will probably not see them.
+Please create an issue on the [Issue Tracker](https://github.com/rickysarraf/laptop-mode-tools/issues), or mail/CC bug reports and feature requests to <a href="mailto:rrs@researchut.com ">Ritesh Raj Sarraf</a> or send them to the [Laptop Mode Tools Mailing List](https://groups.google.com/d/forum/laptop-mode-tools). If you post them on the linux kernel mailing list I will probably not see them.
 
 
 <h3>Linux Journal Article</h3>
