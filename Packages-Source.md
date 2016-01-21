@@ -10,10 +10,10 @@ Laptop Mode Tools, since around version 1.56+, has support for kernel hotplug ev
 
 Download the file (`laptop-mode-tools_x.y.tar.gz`, where x.y is the version number) further down this page, and extract it using:
 
->tar xzf laptop-mode-tools_x.y.tar.gz
->Become root and install it:
+>tar xzf laptop-mode-tools_x.y.tar.gz<br><br>
+>Become root and install it:<br>
 >su
->(type your root password)
+>(type your root password)<br><br>
 >cd laptop-mode-tools_x.y
 >./install.sh
 
