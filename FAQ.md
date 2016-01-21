@@ -4,11 +4,11 @@
 
   <h3>Mailing list</h3>
 
-There is a laptop-mode mailing list <a href="http://mailman.samwel.tk/mailman/listinfo/laptop-mode">here</a>, on which you are free to discuss anything related to laptop mode, laptop mode tools, and power saving in general. Mailing list <a href="http://mailman.samwel.tk/pipermail/laptop-mode/">archives</a> are also available.
+There is a laptop-mode mailing list <a href="https://groups.google.com/d/forum/laptop-mode-tools">here</a>, on which you are free to discuss anything related to laptop mode, laptop mode tools, and power saving in general. Mailing list <a href="https://groups.google.com/d/forum/laptop-mode-tools">archives</a> are also available.
 
   <h3>Spinning down too many times may kill hard drives</h3>
 
-Desktop hard drives are usually rated for only 40,000-50,000 spinups, and one spinup every 10 minutes will kill your 40,000-spinup HD in 277 days. So this is NOT recommended for server use, unless you increase the spinup interval dramatically, to say once every hour or two. Laptop hard drives are usually rated for around 300,000 spinups, so those will last about 2083 days or 6 years if you have them powered on 24-7.
+Desktop hard drives (Magnetic Rotational Drives) are usually rated for only 40,000-50,000 spinups, and one spinup every 10 minutes will kill your 40,000-spinup HD in 277 days. So this is NOT recommended for server use, unless you increase the spinup interval dramatically, to say once every hour or two. Laptop hard drives are usually rated for around 300,000 spinups, so those will last about 2083 days or 6 years if you have them powered on 24-7.
 
   <h3>If my machine crashes or runs out of power, will I lose all my work?</h3>
 
