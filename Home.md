@@ -7,7 +7,7 @@ Installation
 Install a package from the [packages page](http://samwel.tk/laptop_mode/packages). If you are going to use this on a non-laptop machine, be sure to read the [FAQ](http://samwel.tk/laptop_mode/faq) first.
 
 Support
-If you experience any problems, be sure to check the FAQ first. Otherwise, Open a [ticket](https://github.com/rickysarraf/laptop-mode-tools/issues), or ask a question on the [mailing list](http://mailman.samwel.tk/mailman/listinfo/laptop-mode). If neither work, you can send an e-mail to Ritesh Raj Sarraf
+If you experience any problems, be sure to check the FAQ first. Otherwise, Open a [ticket](https://github.com/rickysarraf/laptop-mode-tools/issues), or ask a question on the [mailing list](https://groups.google.com/d/forum/laptop-mode-tools). If neither work, you can send an e-mail to Ritesh Raj Sarraf
 # Some common problems and fixing them
 
 
