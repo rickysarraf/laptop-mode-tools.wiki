@@ -2,7 +2,7 @@ The following links may be of interest:
 
 <ol>
 
-<li>Laptop mode <a href="http://mailman.samwel.tk/mailman/listinfo/laptop-mode">mailing list</a> and <a href="http://mailman.samwel.tk/pipermail/laptop-mode/">mailing list archives</a>.</li>
+<li>Laptop mode <a href="https://groups.google.com/d/forum/laptop-mode-tools">mailing list</a> and <a href="https://groups.google.com/d/forum/laptop-mode-tools">mailing list archives</a>.</li>
 
 <li><a href="http://www.linuxjournal.com/article.php?sid=7539">Linux Journal Article</a>&nbsp; (from the September 2004 issue)</li>
 
