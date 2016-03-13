@@ -24,6 +24,10 @@ can blacklist them.
 For details on blacklisting the device, please refer to the configuration
 details in _**/etc/laptop-mode/conf.d/runtime-pm.conf**_
 
+## PowerTop reports some power savings
+
+There are some features, for which, powertop misreports them as possible power savings. One such example is in this [Bug Report](https://github.com/rickysarraf/laptop-mode-tools/issues/44)
+But there may be some power saving features that are not yet covered by Laptop Mode Tools. If you find a generic power saving feature you would like to see in Laptop Mode Tools, please file a bug report or raise a pull request.
 
 ## Spinning down too many times may kill hard drives
 
