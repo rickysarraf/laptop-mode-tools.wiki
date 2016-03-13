@@ -10,11 +10,14 @@ Many devices advertise power savings but misbehave when power savings
 is triggered. Laptop Mode Tools, by default, enabled power savings
 for all devices.
 
+In newer version of Laptop Mode Tools (1.69 and above), we have revised the default list of blacklisted devices. **USB Mice, USB Keyboards** and **USB Storage** are obvious device types.
+
 If you have devices, that mis-behave when running on battery, you
 can blacklist them.
 
 For details on blacklisting the device, please refer to the configuration
 details in _**/etc/laptop-mode/conf.d/runtime-pm.conf**_
+
 
 ## Spinning down too many times may kill hard drives
 
