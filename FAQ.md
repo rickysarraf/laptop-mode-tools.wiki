@@ -4,6 +4,12 @@
 
 There is a laptop-mode mailing list <a href="https://groups.google.com/d/forum/laptop-mode-tools">here</a>, on which you are free to discuss anything related to laptop mode, laptop mode tools, and power saving in general. Mailing list <a href="https://groups.google.com/d/forum/laptop-mode-tools">archives</a> are also available.
 
+## Laptop Mode Tools and Systemd
+
+Laptop Mode Tools is well integrated into systemd init service. Laptop Mode Tools provides a main service file: _laptop-mode.service_ This is the main service file to start/stop the Laptop Mode Tools service.
+
+Laptop Mode Tools also provides 2 additional service/time units for special use cases. _laptop-mode.timer_ and _lmt-poll.service_ can be used for periodic wakeup and polling.
+
 ## My USB Mouse / Keyboard stops working after seconds of inactivity
 
 Many devices advertise power savings but misbehave when power savings
