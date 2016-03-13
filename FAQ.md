@@ -44,6 +44,12 @@ They may be relevant, because (a) laptop mode will reduce the number of writes, 
 
 If you have laptop mode enabled and your machine crashes, then you will lose up to MAX_LOST_WORK_SECONDS seconds of work. If you really need to have something written to disk, issue the "sync" command. If you have laptop mode enabled and your machine runs out of power, you will not lose as much work (provided you have an ACPI laptop, as most current PC laptops are) because laptop mode is automatically disabled when the battery almost runs out.
 
+## Does Laptop Mode Tools work after resume from suspend
+
+Yes. Laptop Mode Tools has independently supported working even in scenarios of _resume from suspend_ since around version 1.60 and above. On older version, it relied on other tools to help invoke after a resume. Today, Laptop Mode Tools works, both, on systems with systemd and SystemV Init.
+
+A _**resume from suspend**_ workflow is where user suspends while on Battery and resumes when back on AC, or vice versa. 
+
 ## Linux Journal article
 
 There's an article in the Linux Journal September 2004 issue. It can be found online at <a href="http://www.linuxjournal.com/article/7539">http://www.linuxjournal.com/article/7539</a>. It's not really up-to-date anymore BTW. The most important conclusion from the article is that it doesn't really pay to increase the spun-down time over a minute. I often get mails in which people tell me that they want to go up to one hour or more without disk activity. This is nice for noise reduction purposes, but not for saving power.
