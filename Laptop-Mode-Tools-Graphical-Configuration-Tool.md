@@ -6,7 +6,7 @@ To run the tool, open your terminal and type:
 
 `pkexec /usr/sbin/lmt-config-gui`
 
-You could replace _pkexec_ with the tool of you choice. Other valid options can be _sudo, sux, kdesudo, kdesu, gksudo_ etc.
+You could replace _pkexec_ with the tool of you choice. Other valid options can be _sudo, sux, kdesudo, kdesu, gksudo, gksu_ etc.
 
 
 
