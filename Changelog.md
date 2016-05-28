@@ -1,4 +1,4 @@
-**This page is maintained for historical purpose.**
+**This page is maintained for historical purpose.**<br><br>
 All new release are documented in the [Documentation/revision-history.txt](https://github.com/rickysarraf/laptop-mode-tools/blob/lmt-upstream/Documentation/revision-history.txt) file and on the [Project Release](https://github.com/rickysarraf/laptop-mode-tools/releases) page.
 
 <span style="font-weight: bold;">1.68.1</span> --  Sun Sep 27 14:00:13 IST 2015
