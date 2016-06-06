@@ -98,6 +98,14 @@ Yes. Laptop Mode Tools is a generic power savings tool for Linux. It picked the 
 
 ## Can I force laptop mode on/off?
 
-Yes, kind of. If you want to manually control laptop mode, you need to set all ENABLE_LAPTOP_MODE_* to 1, and then control laptop mode by manually calling the <span style="font-style: italic;">/etc/init.d/laptop-mode</span> script with the "start" and "stop" arguments.
+To completely disabled laptop-mode-tools, you can set it to **0** in **/etc/laptop-mode/laptop-mode.conf**
 
-Note that the <i>/usr/sbin/laptop_mode</i> command does not support the "start" and "stop" commands anymore. These commands interfere with the low-battery detection code, and they default to "auto" for that reason. This design flaw will be corrected by the 2.x major release, which will feature a profile-based configuration system that will allow manual profile switching without interfering with the low-battery detection code.
+```
+###############################################################################
+# Enable/Disable laptop-mode-tools execution
+# ------------------------------------------
+# Set it to 0 to completely disable laptop-mode-tools from running
+###############################################################################
+#
+ENABLE_LAPTOP_MODE_TOOLS=1
+```
