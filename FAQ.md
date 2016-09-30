@@ -2,7 +2,7 @@
 
 ## Mailing list
 
-There is a laptop-mode mailing list <a href="https://groups.google.com/d/forum/laptop-mode-tools">here</a>, on which you are free to discuss anything related to laptop mode, laptop mode tools, and power saving in general. Mailing list <a href="https://groups.google.com/d/forum/laptop-mode-tools">archives</a> are also available.
+There is a laptop-mode mailing list <a href="https://groups.google.com/d/forum/laptop-mode-tools">here</a>, on which you are free to discuss anything related to laptop mode, laptop mode tools, and power saving in general. Mailing list <a href="https://groups.google.com/d/forum/laptop-mode-tools">archives</a> are also available. There is also a pretty good wiki page maintained by [Arch Wiki](https://wiki.archlinux.org/index.php/Laptop_Mode_Tools).
 
 ## Laptop Mode Tools and Systemd
 
