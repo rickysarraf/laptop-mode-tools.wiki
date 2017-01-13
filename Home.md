@@ -6,5 +6,5 @@ Laptop Mode Tools is a laptop power saving package for Linux systems. It allows 
 Installation
 Install a package from the [packages page](https://github.com/rickysarraf/laptop-mode-tools/wiki/Packages). If you are going to use this on a non-laptop machine, be sure to read the [FAQ](https://github.com/rickysarraf/laptop-mode-tools/wiki/FAQ) first.
 
-Support
+**Support**
 If you experience any problems, be sure to check the FAQ first. Otherwise, Open a [ticket](https://github.com/rickysarraf/laptop-mode-tools/issues), or ask a question on the [mailing list](https://groups.google.com/d/forum/laptop-mode-tools). If neither work, you can send an e-mail to Ritesh Raj Sarraf
