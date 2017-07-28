@@ -13,7 +13,7 @@ Laptop Mode Tools also provides 2 additional service/time units for special use 
 ## My USB Mouse / Keyboard stops working after seconds of inactivity
 
 Many devices advertise power savings but misbehave when power savings
-is triggered. Laptop Mode Tools, by default, enabled power savings
+is triggered. Laptop Mode Tools, by default, enables power savings
 for all devices.
 
 In newer version of Laptop Mode Tools (1.69 and above), we have revised the default list of blacklisted devices. **USB Mice, USB Keyboards** and **USB Storage** are obvious device types.
