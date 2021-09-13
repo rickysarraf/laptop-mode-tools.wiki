@@ -13,8 +13,7 @@ The language internationalization of laptop mode tools refers to the implementat
 You need to install the two packages `qttools5-dev-tools` and `pyqt5-dev-tools`.
 
 2. Generate the corresponding language file<br>
-- Enter the `laptop-mode-tools/gui` directory and generate the `ts` file(named in the language of the system, such as zh_CN.ts) of the corresponding language, for example:<br>
-    `pylupdate5 ./lmt.py -ts ../usr/share/laptop-mode-tools/locale/zh_CN.ts`
+- Enter the project root directory and execute the `./pylupdate.sh` script to generate the .ts file for the corresponding language
 
 - Enter the `laptop-mode-tools/usr/share/laptop-mode-tools/locale` directory and generate the `qm` file(named in the language of the system, such as zh_CN.qm) of the corresponding language, for example:<br>
     `lrelease ./zh_CN.ts`
